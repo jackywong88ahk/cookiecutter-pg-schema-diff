@@ -1,0 +1,11 @@
+{
+  "project_name": "pg-schema-diff",
+  "project_slug": "{{ cookiecutter.project_name.lower().replace(' ', '_') }}",
+  "project_short_description": "Compare PostgreSQL schemas without AI",
+  "version": "0.1.0",
+  "author_name": "Your Name",
+  "author_email": "you@example.com",
+  "use_confluence": "y",
+  "use_black": "y",
+  "use_pytest": "y"
+}
